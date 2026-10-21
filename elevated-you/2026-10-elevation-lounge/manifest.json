@@ -1,0 +1,104 @@
+{
+  "client": "elevated-you",
+  "campaign": "2026-10-elevation-lounge",
+  "base_url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/",
+  "updated": "2026-10-21T19:57:13+00:00",
+  "files": [
+    {
+      "name": "EL01B_5Tracks_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL01B_5Tracks_1080x1080.png",
+      "bytes": 507103,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL01B_5Tracks_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL01B_5Tracks_1080x1920.png",
+      "bytes": 1088149,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL01_Craving_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL01_Craving_1080x1080.png",
+      "bytes": 492559,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL01_Craving_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL01_Craving_1080x1920.png",
+      "bytes": 1106488,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL02_TastingRoom_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL02_TastingRoom_1080x1080.png",
+      "bytes": 401518,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL02_TastingRoom_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL02_TastingRoom_1080x1920.png",
+      "bytes": 381112,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL03_NowPlaying_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL03_NowPlaying_1080x1080.png",
+      "bytes": 1793403,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL03_NowPlaying_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL03_NowPlaying_1080x1920.png",
+      "bytes": 3101139,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL04_Testimonial_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL04_Testimonial_1080x1080.png",
+      "bytes": 124337,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL04_Testimonial_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL04_Testimonial_1080x1920.png",
+      "bytes": 173525,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL05_ChangeYourBrain_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL05_ChangeYourBrain_1080x1080.png",
+      "bytes": 318953,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL05_ChangeYourBrain_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL05_ChangeYourBrain_1080x1920.png",
+      "bytes": 452117,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL06_ImagineItsEasy_1080x1080.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL06_ImagineItsEasy_1080x1080.png",
+      "bytes": 1152490,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL06_ImagineItsEasy_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL06_ImagineItsEasy_1080x1920.png",
+      "bytes": 1923632,
+      "content_type": "image/png"
+    },
+    {
+      "name": "EL_Video_Captioned_1080x1920.mp4",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL_Video_Captioned_1080x1920.mp4",
+      "bytes": 56328494,
+      "content_type": "video/mp4"
+    },
+    {
+      "name": "EL_Video_Thumbnail_1080x1920.png",
+      "url": "https://clayripma.github.io/ad-creatives/elevated-you/2026-10-elevation-lounge/EL_Video_Thumbnail_1080x1920.png",
+      "bytes": 1473226,
+      "content_type": "image/png"
+    }
+  ]
+}
