@@ -1,0 +1,20 @@
+{
+  "client": "vestmap",
+  "campaign": "2026-10-v6-video",
+  "base_url": "https://clayripma.github.io/ad-creatives/vestmap/2026-10-v6-video/",
+  "updated": "2026-10-30T20:15:32+00:00",
+  "files": [
+    {
+      "name": "VestMap-v6-cover-1080.jpg",
+      "url": "https://clayripma.github.io/ad-creatives/vestmap/2026-10-v6-video/VestMap-v6-cover-1080.jpg",
+      "bytes": 44507,
+      "content_type": "image/jpeg"
+    },
+    {
+      "name": "VestMap-v6-square-1080.mp4",
+      "url": "https://clayripma.github.io/ad-creatives/vestmap/2026-10-v6-video/VestMap-v6-square-1080.mp4",
+      "bytes": 9945226,
+      "content_type": "video/mp4"
+    }
+  ]
+}
