@@ -2,7 +2,7 @@
   "client": "denver-athletic-club",
   "campaign": "2026-11-holiday-sign-up-bonuses",
   "base_url": "https://clayripma.github.io/ad-creatives/denver-athletic-club/2026-11-holiday-sign-up-bonuses/",
-  "updated": "2026-11-02T18:21:29+00:00",
+  "updated": "2026-11-02T18:33:35+00:00",
   "files": [
     {
       "name": "A_menu_1080x1350.png",
@@ -47,6 +47,12 @@
       "content_type": "video/mp4"
     },
     {
+      "name": "V1_sign_up_bonuses_21s_4x5_thumb.png",
+      "url": "https://clayripma.github.io/ad-creatives/denver-athletic-club/2026-11-holiday-sign-up-bonuses/V1_sign_up_bonuses_21s_4x5_thumb.png",
+      "bytes": 1137935,
+      "content_type": "image/png"
+    },
+    {
       "name": "V1_sign_up_bonuses_21s_9x16.mp4",
       "url": "https://clayripma.github.io/ad-creatives/denver-athletic-club/2026-11-holiday-sign-up-bonuses/V1_sign_up_bonuses_21s_9x16.mp4",
       "bytes": 22740605,
@@ -65,10 +71,22 @@
       "content_type": "video/mp4"
     },
     {
+      "name": "V2_december_at_the_club_22s_4x5_thumb.png",
+      "url": "https://clayripma.github.io/ad-creatives/denver-athletic-club/2026-11-holiday-sign-up-bonuses/V2_december_at_the_club_22s_4x5_thumb.png",
+      "bytes": 1392081,
+      "content_type": "image/png"
+    },
+    {
       "name": "V3_come_see_the_club_17s_4x5.mp4",
       "url": "https://clayripma.github.io/ad-creatives/denver-athletic-club/2026-11-holiday-sign-up-bonuses/V3_come_see_the_club_17s_4x5.mp4",
       "bytes": 14278624,
       "content_type": "video/mp4"
+    },
+    {
+      "name": "V3_come_see_the_club_17s_4x5_thumb.png",
+      "url": "https://clayripma.github.io/ad-creatives/denver-athletic-club/2026-11-holiday-sign-up-bonuses/V3_come_see_the_club_17s_4x5_thumb.png",
+      "bytes": 1248243,
+      "content_type": "image/png"
     },
     {
       "name": "V3_come_see_the_club_17s_9x16.mp4",
