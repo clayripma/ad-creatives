@@ -1,0 +1,56 @@
+{
+  "client": "sizable-energy",
+  "campaign": "2026-12-meta-launch",
+  "base_url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/",
+  "updated": "2026-12-07T17:49:02+00:00",
+  "files": [
+    {
+      "name": "Sizable_V1_First-Power-in-18-Months_4x5.mp4",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V1_First-Power-in-18-Months_4x5.mp4",
+      "bytes": 59611119,
+      "content_type": "video/mp4"
+    },
+    {
+      "name": "Sizable_V1_First-Power-in-18-Months_4x5_cover.png",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V1_First-Power-in-18-Months_4x5_cover.png",
+      "bytes": 858989,
+      "content_type": "image/png"
+    },
+    {
+      "name": "Sizable_V1_First-Power-in-18-Months_9x16.mp4",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V1_First-Power-in-18-Months_9x16.mp4",
+      "bytes": 76112317,
+      "content_type": "video/mp4"
+    },
+    {
+      "name": "Sizable_V1_First-Power-in-18-Months_9x16_cover.png",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V1_First-Power-in-18-Months_9x16_cover.png",
+      "bytes": 1226534,
+      "content_type": "image/png"
+    },
+    {
+      "name": "Sizable_V2_How-It-Works_4x5.mp4",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V2_How-It-Works_4x5.mp4",
+      "bytes": 76197853,
+      "content_type": "video/mp4"
+    },
+    {
+      "name": "Sizable_V2_How-It-Works_4x5_cover.png",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V2_How-It-Works_4x5_cover.png",
+      "bytes": 1244045,
+      "content_type": "image/png"
+    },
+    {
+      "name": "Sizable_V3_Reinventing-Pumped-Hydro-Offshore_4x5.mp4",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V3_Reinventing-Pumped-Hydro-Offshore_4x5.mp4",
+      "bytes": 79495461,
+      "content_type": "video/mp4"
+    },
+    {
+      "name": "Sizable_V3_Reinventing-Pumped-Hydro-Offshore_4x5_cover.png",
+      "url": "https://clayripma.github.io/ad-creatives/sizable-energy/2026-12-meta-launch/Sizable_V3_Reinventing-Pumped-Hydro-Offshore_4x5_cover.png",
+      "bytes": 1062815,
+      "content_type": "image/png"
+    }
+  ]
+}
