@@ -1,0 +1,26 @@
+{
+  "client": "vestmap",
+  "campaign": "2026-12-3k-variants",
+  "base_url": "https://clayripma.github.io/ad-creatives/vestmap/2026-12-3k-variants/",
+  "updated": "2026-12-11T17:22:10+00:00",
+  "files": [
+    {
+      "name": "V3-new-data-chicago-renters-1x1.png",
+      "url": "https://clayripma.github.io/ad-creatives/vestmap/2026-12-3k-variants/V3-new-data-chicago-renters-1x1.png",
+      "bytes": 425869,
+      "content_type": "image/png"
+    },
+    {
+      "name": "V4-map-inside-claude-1x1.png",
+      "url": "https://clayripma.github.io/ad-creatives/vestmap/2026-12-3k-variants/V4-map-inside-claude-1x1.png",
+      "bytes": 461341,
+      "content_type": "image/png"
+    },
+    {
+      "name": "V5-layered-stack-1x1.png",
+      "url": "https://clayripma.github.io/ad-creatives/vestmap/2026-12-3k-variants/V5-layered-stack-1x1.png",
+      "bytes": 317289,
+      "content_type": "image/png"
+    }
+  ]
+}
